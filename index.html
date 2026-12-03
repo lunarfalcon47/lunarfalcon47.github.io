@@ -1,0 +1,1238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的极品姐姐_家庭日常短片_真实温情视频品牌</title>
+<meta name="description" content="我的极品姐姐官方网站，聚焦姐弟日常、家庭成长与温情记录的视频品牌，持续运营原创高清内容社区，陪伴每一个真实的家庭故事。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d9543a'/%3E%3Ccircle cx='24' cy='26' r='9' fill='%23ffe9df'/%3E%3Ccircle cx='42' cy='30' r='7' fill='%23ffe9df'/%3E%3Cpath d='M12 50c4-9 12-13 20-13s16 4 20 13' fill='none' stroke='%23ffe9df' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#2a211c;
+  --ink-2:#5b4a41;
+  --paper:#fbf5ee;
+  --card:#fffaf4;
+  --line:#e6d7c8;
+  --brand:#d9543a;
+  --brand-2:#f08a3c;
+  --brand-soft:#fde3d6;
+  --green:#5f7a58;
+  --shadow:0 10px 30px rgba(90,60,40,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+}
+img,svg{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit;font-size:inherit;}
+ul,ol{margin:0;padding:0;list-style:none;}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800;letter-spacing:.01em;}
+p{margin:0 0 .8em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.anchor-offset{scroll-margin-top:130px;}
+
+/* ===== 吸顶公告 + 页头 ===== */
+.sticky-top{position:sticky;top:0;z-index:80;}
+.notice-bar{
+  background:linear-gradient(90deg,#c8422a,#e06a34 55%,#f09845);
+  color:#fff8f2;
+  font-size:13.5px;
+  letter-spacing:.02em;
+}
+.notice-inner{
+  width:min(1180px,92vw);margin:0 auto;
+  display:flex;align-items:center;gap:12px;
+  padding:8px 0;
+  overflow:hidden;
+}
+.notice-label{
+  flex:none;background:rgba(255,255,255,.2);
+  border:1px solid rgba(255,255,255,.45);
+  border-radius:999px;padding:1px 10px;font-weight:700;font-size:12px;
+}
+.notice-track{overflow:hidden;white-space:nowrap;flex:1;}
+.notice-track span{display:inline-block;animation:slide 26s linear infinite;}
+@keyframes slide{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.notice-inner:hover .notice-track span{animation-play-state:paused;}
+
+header.site-head{
+  background:rgba(251,245,238,.94);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  width:min(1180px,92vw);margin:0 auto;
+  display:flex;align-items:center;gap:22px;
+  padding:12px 0;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:none;}
+.logo-mark{
+  width:42px;height:42px;border-radius:13px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-weight:900;font-size:18px;
+  box-shadow:0 6px 16px rgba(217,84,58,.32);
+}
+.logo-text b{display:block;font-size:17px;letter-spacing:.02em;}
+.logo-text small{display:block;font-size:11px;color:var(--ink-2);letter-spacing:.22em;}
+nav.main-nav{margin-left:auto;display:flex;align-items:center;gap:4px;}
+nav.main-nav a{
+  padding:8px 12px;border-radius:10px;font-size:14.5px;color:var(--ink-2);
+  transition:.2s;
+}
+nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand);}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none;}
+.search-box{
+  display:flex;align-items:center;gap:6px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:5px 6px 5px 14px;
+}
+.search-box input{
+  border:0;outline:none;background:transparent;width:130px;font-size:14px;color:var(--ink);
+}
+.search-box button{
+  background:var(--brand);color:#fff;border-radius:999px;
+  padding:5px 14px;font-size:13.5px;font-weight:700;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border-radius:999px;padding:10px 20px;font-weight:700;font-size:14.5px;
+  transition:transform .18s, box-shadow .18s, background .18s;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(217,84,58,.3);}
+.btn-primary:hover{background:#c44529;}
+.btn-ghost{border:1.5px solid var(--brand);color:var(--brand);background:transparent;}
+.btn-ghost:hover{background:var(--brand-soft);}
+.btn-line{border:1.5px solid var(--line);color:var(--ink-2);background:#fff;}
+.btn-sm{padding:6px 13px;font-size:13px;border-radius:999px;}
+.menu-toggle{display:none;font-size:22px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;}
+
+/* ===== 首屏 ===== */
+.hero{padding:46px 0 58px;position:relative;overflow:hidden;}
+.hero::before{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  height:420px;background:radial-gradient(circle,rgba(240,138,60,.16),transparent 68%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:5fr 5fr;gap:44px;align-items:center;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:5px 14px;font-size:12.5px;font-weight:700;color:var(--brand);letter-spacing:.08em;
+}
+.hero h1{font-size:clamp(30px,4.6vw,52px);margin:16px 0 8px;letter-spacing:.03em;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-sub{font-size:clamp(15px,1.7vw,18px);color:var(--ink-2);font-weight:600;margin-bottom:14px;}
+.hero-desc{color:var(--ink-2);font-size:15.5px;margin-bottom:20px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:460px;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;}
+.stat b{display:block;font-size:22px;color:var(--brand);line-height:1.2;}
+.stat span{font-size:12.5px;color:var(--ink-2);}
+.hero-visual{position:relative;}
+.hero-visual figure{margin:0;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-visual figcaption{
+  font-size:12.5px;color:var(--ink-2);margin-top:10px;display:flex;justify-content:space-between;gap:10px;
+}
+.hero-badge{
+  position:absolute;left:-14px;bottom:54px;background:#fff;border-radius:14px;
+  padding:10px 16px;box-shadow:var(--shadow);font-size:13px;font-weight:700;color:var(--green);
+  border:1px solid var(--line);
+}
+
+/* ===== 通用 section ===== */
+section.block{padding:54px 0;}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:26px;flex-wrap:wrap;}
+.sec-head h2{font-size:clamp(22px,2.6vw,30px);}
+.sec-head h2 span{color:var(--brand);}
+.sec-head p{color:var(--ink-2);font-size:14.5px;margin:6px 0 0;max-width:640px;}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;}
+.tag{
+  display:inline-block;background:var(--brand-soft);color:#b03f27;
+  font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;
+}
+.tag.green{background:#e3ecdd;color:#456b3f;}
+.tag.grey{background:#eee6dd;color:var(--ink-2);}
+
+/* ===== 焦点区 ===== */
+.focus-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start;}
+.focus-main{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .2s;
+}
+.focus-main:hover{transform:translateY(-3px);}
+.focus-main figure{margin:0;position:relative;}
+.play-dot{
+  position:absolute;inset:auto 16px 16px auto;background:rgba(42,33,28,.72);
+  color:#fff;border-radius:999px;font-size:12.5px;padding:4px 12px;font-weight:700;
+}
+.focus-body{padding:20px 22px 22px;}
+.focus-body h3{font-size:21px;margin-bottom:8px;}
+.focus-body p{font-size:14.5px;color:var(--ink-2);}
+.meta-line{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--ink-2);margin:10px 0 14px;}
+.meta-line b{color:var(--brand);}
+.card-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;}
+
+.focus-list{display:grid;gap:12px;}
+.list-item{
+  display:flex;gap:14px;align-items:flex-start;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;
+  transition:.2s;
+}
+.list-item:hover{border-color:var(--brand-2);box-shadow:0 6px 18px rgba(90,60,40,.09);}
+.list-item .idx{
+  flex:none;width:30px;height:30px;border-radius:9px;background:var(--brand-soft);
+  color:var(--brand);font-weight:800;display:grid;place-items:center;font-size:14px;
+}
+.list-item h4{font-size:15.5px;margin-bottom:3px;}
+.list-item p{font-size:13px;color:var(--ink-2);margin:0;}
+
+/* ===== 视频条目 ===== */
+.video-list{display:grid;gap:14px;}
+.video-item{
+  display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;
+  transition:.2s;
+}
+.video-item:hover{border-color:var(--brand-2);}
+.video-item h3{font-size:17px;margin-bottom:5px;}
+.video-item p{font-size:13.5px;color:var(--ink-2);margin:0 0 8px;}
+.video-item .tag-row{margin-bottom:2px;}
+.video-side{display:flex;flex-direction:column;gap:8px;align-items:flex-end;min-width:150px;}
+.video-side .meta-line{margin:0;justify-content:flex-end;}
+.like-btn{
+  display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);
+  border-radius:999px;padding:5px 12px;font-size:13px;background:#fff;color:var(--ink-2);
+  transition:.18s;
+}
+.like-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:700;}
+.fave-btn{
+  display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);
+  border-radius:999px;padding:5px 12px;font-size:13px;background:#fff;color:var(--ink-2);
+}
+.fave-btn.active{background:#fdeaf1;border-color:#d5527a;color:#c93c68;font-weight:700;}
+
+/* ===== 关键词解析 ===== */
+.analysis{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.analysis-inner{max-width:900px;margin:0 auto;}
+.analysis h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:8px;}
+.analysis h3{font-size:18.5px;margin:26px 0 8px;color:#a83d26;}
+.analysis p{color:var(--ink-2);font-size:15px;}
+.analysis .quote{
+  border-left:4px solid var(--brand-2);background:var(--paper);
+  padding:12px 18px;border-radius:0 12px 12px 0;color:var(--ink);font-weight:600;margin:18px 0;
+}
+.analysis-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px;}
+.mini-stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;}
+.mini-stat b{display:block;font-size:20px;color:var(--brand);}
+.mini-stat span{font-size:12.5px;color:var(--ink-2);}
+
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+.topic-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;display:flex;flex-direction:column;gap:10px;transition:.2s;
+}
+.topic-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.topic-card .status{font-size:12px;color:var(--green);font-weight:700;}
+.topic-card h3{font-size:18px;}
+.topic-card p{font-size:13.5px;color:var(--ink-2);margin:0;}
+.topic-card ul{display:grid;gap:6px;margin:4px 0 0;}
+.topic-card li{font-size:13px;color:var(--ink-2);padding-left:16px;position:relative;}
+.topic-card li::before{content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:50%;background:var(--brand-2);}
+
+/* ===== 作者 ===== */
+.author-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;}
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+  text-align:center;transition:.2s;
+}
+.author-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.avatar{
+  width:64px;height:64px;border-radius:50%;margin:0 auto 12px;
+  display:grid;place-items:center;font-weight:900;font-size:22px;color:#fff;
+}
+.av-1{background:linear-gradient(135deg,#e0643f,#f4a books);}
+.av-1{background:linear-gradient(135deg,#e0643f,#f4a259);}
+.av-2{background:linear-gradient(135deg,#5f7a58,#9dbb8d);}
+.av-3{background:linear-gradient(135deg,#4a6f8a,#8fb6cf);}
+.av-4{background:linear-gradient(135deg,#9a5f8f,#d5a3cc);}
+.author-card h3{font-size:16px;margin-bottom:2px;}
+.author-card .role{font-size:12.5px;color:var(--brand);font-weight:700;margin-bottom:8px;}
+.author-card p{font-size:13px;color:var(--ink-2);margin:0 0 10px;}
+.author-nums{display:flex;justify-content:center;gap:16px;font-size:12px;color:var(--ink-2);}
+.author-nums b{display:block;color:var(--ink);font-size:14px;}
+.author-more{margin-top:10px;}
+
+/* ===== 评价（双列短评） ===== */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+.comment-card{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;
+}
+.comment-head{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+.comment-head .avatar{width:36px;height:36px;font-size:14px;margin:0;}
+.comment-head b{font-size:14px;}
+.comment-head span{font-size:12px;color:var(--ink-2);margin-left:auto;}
+.comment-card p{font-size:14px;color:var(--ink-2);margin:0 0 8px;}
+.stars{color:#e8a13b;font-size:13px;letter-spacing:2px;}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:10px;max-width:900px;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;
+  transition:.2s;
+}
+details[open]{border-color:var(--brand-2);box-shadow:0 6px 18px rgba(90,60,40,.08);}
+summary{
+  cursor:pointer;font-weight:700;font-size:15.5px;list-style:none;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";color:var(--brand);font-weight:900;font-size:18px;}
+details[open] summary::after{content:"−";}
+details p{font-size:14px;color:var(--ink-2);margin:10px 0 0;}
+
+/* ===== 动态 + 合作 ===== */
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:start;}
+.news-list{display:grid;gap:10px;}
+.news-item{
+  display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:13px 16px;
+}
+.news-item time{flex:none;font-size:12px;color:var(--brand);font-weight:700;padding-top:3px;}
+.news-item h4{font-size:14.5px;margin-bottom:2px;}
+.news-item p{font-size:12.8px;color:var(--ink-2);margin:0;}
+.partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+.partner{
+  background:#fff;border:1px dashed var(--line);border-radius:14px;padding:16px 14px;
+  text-align:center;font-weight:700;font-size:14px;color:var(--ink-2);
+}
+.partner small{display:block;font-weight:500;font-size:11.5px;color:#9b8b80;margin-top:4px;}
+
+/* ===== 投稿/联系 ===== */
+.cta-band{
+  background:linear-gradient(120deg,#3a2b22,#6b4130 60%,#a9562f);
+  color:#fff5ec;border-radius:24px;padding:38px 34px;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center;
+}
+.cta-band h2{font-size:clamp(22px,2.6vw,29px);margin-bottom:8px;}
+.cta-band p{color:#f3ddcb;font-size:14.5px;margin:0;}
+.cta-band .btn-primary{background:#f6a05c;color:#3a2418;box-shadow:none;}
+.cta-band .btn-line{background:transparent;color:#fff5ec;border-color:#c98d69;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end;}
+
+/* ===== 页脚 ===== */
+footer.site-foot{
+  background:#241a15;color:#cdbcaf;margin-top:40px;padding:44px 0 22px;font-size:13.5px;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px;margin-bottom:26px;}
+.foot-grid h4{color:#fff2e6;font-size:14.5px;margin-bottom:12px;letter-spacing:.05em;}
+.foot-grid li{margin-bottom:7px;}
+.foot-grid a:hover{color:#f6a05c;}
+.foot-brand b{color:#fff2e6;font-size:16px;display:block;margin-bottom:8px;}
+.foot-bottom{
+  border-top:1px solid #3b2c24;padding-top:16px;display:flex;flex-wrap:wrap;
+  justify-content:space-between;gap:10px;color:#9d8b7e;font-size:12.5px;
+}
+
+/* ===== Toast / 弹窗 / 回顶 ===== */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#2a211c;color:#fff6ee;padding:11px 22px;border-radius:999px;
+  font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(30,20,14,.55);z-index:150;
+  display:none;align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fffaf4;border-radius:20px;padding:26px;max-width:520px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{font-size:19px;margin-bottom:6px;}
+.modal p{font-size:14px;color:var(--ink-2);}
+.modal .field{display:grid;gap:6px;margin:12px 0;}
+.modal label{font-size:13px;font-weight:700;color:var(--ink-2);}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:9px 12px;
+  font-family:inherit;font-size:14px;background:#fff;outline:none;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand-2);}
+.modal-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:14px;}
+.to-top{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:20px;display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(217,84,58,.4);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+
+@media (max-width:1000px){
+  .hero-grid{grid-template-columns:1fr;gap:28px;}
+  .focus-grid{grid-template-columns:1fr;}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .author-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .two-col{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .cta-actions{justify-content:flex-start;}
+  .analysis-grid{grid-template-columns:1fr;}
+}
+@media (max-width:760px){
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:var(--paper);
+    border-bottom:1px solid var(--line);padding:10px 4vw 16px;
+    display:none;flex-direction:column;align-items:stretch;gap:2px;
+  }
+  nav.main-nav.open{display:flex;}
+  nav.main-nav a{padding:11px 14px;}
+  .head-inner{flex-wrap:wrap;position:relative;}
+  .menu-toggle{display:block;margin-left:auto;}
+  .head-tools{width:100%;order:5;}
+  .search-box{flex:1;}
+  .search-box input{width:100%;}
+  .video-item{grid-template-columns:1fr;}
+  .video-side{align-items:flex-start;}
+  .comment-grid{grid-template-columns:1fr;}
+  .topic-grid{grid-template-columns:1fr;}
+  .partner-grid{grid-template-columns:1fr 1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .hero-badge{left:8px;bottom:8px;}
+  .notice-label{display:none;}
+}
+@media (max-width:520px){
+  .author-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice-bar">
+    <div class="notice-inner">
+      <span class="notice-label">官方发布</span>
+      <div class="notice-track">
+        <span>新增《我的极品姐姐·冬日回家篇》上下集｜姐姐厨房第 12 期上线｜“姐弟默契挑战赛”报名开启｜创作者开放日 12 月 18 日直播｜官方高清合集更新至 86 条&nbsp;&nbsp;&nbsp;&nbsp;新增《我的极品姐姐·冬日回家篇》上下集｜姐姐厨房第 12 期上线｜“姐弟默契挑战赛”报名开启｜创作者开放日 12 月 18 日直播｜官方高清合集更新至 86 条&nbsp;&nbsp;&nbsp;&nbsp;</span>
+      </div>
+    </div>
+  </div>
+  <header class="site-head">
+    <div class="head-inner">
+      <a class="logo" href="#top" aria-label="我的极品姐姐 官方网站首页">
+        <span class="logo-mark">姐</span>
+        <span class="logo-text"><b>我的极品姐姐</b><small>OFFICIAL SITE</small></span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#focus">焦点内容</a>
+        <a href="#videos">精品视频</a>
+        <a href="#analysis">品牌解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#comments">用户口碑</a>
+        <a href="#faq">帮助中心</a>
+        <a href="#submit">投稿合作</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索姐姐日常 / 家庭记录" aria-label="站内搜索">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <a class="btn btn-primary btn-sm" href="#submit">投稿入口</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="展开导航" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-kicker">官网 · 家庭温情视频品牌</span>
+        <h1>我的极品姐姐</h1>
+        <p class="hero-sub">把姐弟之间的日常，拍成值得反复回看的<em>高清原创视频</em></p>
+        <p class="hero-desc">作为深耕家庭日常赛道的视频品牌，我们以“我的极品姐姐”为主线，持续记录真实、温暖、有点好笑的姐弟相处现场，为创作者与企业搭建高品质内容生态，让每一个普通家庭的故事被认真看见。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">观看精品内容</a>
+          <a class="btn btn-ghost" href="#submit">上传我的故事</a>
+          <button class="btn btn-line" data-open="submitModal">报名默契挑战赛</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>860+</b><span>官方原创视频</span></div>
+          <div class="stat"><b>1,240万</b><span>全平台累计播放</span></div>
+          <div class="stat"><b>92.6%</b><span>用户口碑好评率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <svg viewBox="0 0 720 500" role="img" aria-label="姐姐在厨房端出热汤，弟弟举着手机拍摄的家庭场景插画" style="width:100%;height:auto;aspect-ratio:720/500;">
+            <defs>
+              <linearGradient id="hgSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f7c98a"/><stop offset="1" stop-color="#f2a06a"/>
+              </linearGradient>
+              <linearGradient id="hgWall" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fff1e2"/><stop offset="1" stop-color="#f6d9c2"/>
+              </linearGradient>
+            </defs>
+            <rect width="720" height="500" fill="url(#hgWall)"/>
+            <rect y="360" width="720" height="140" fill="#e2b48d"/>
+            <rect x="0" y="350" width="720" height="14" fill="#d29b6f"/>
+            <rect x="470" y="70" width="190" height="160" rx="10" fill="url(#hgSky)"/>
+            <line x1="565" y1="70" x2="565" y2="230" stroke="#fff" stroke-width="6"/>
+            <line x1="470" y1="150" x2="660" y2="150" stroke="#fff" stroke-width="6"/>
+            <circle cx="150" cy="120" r="54" fill="#f6b47b"/>
+            <path d="M96 320c0-58 24-100 54-100s54 42 54 100z" fill="#d9543a"/>
+            <circle cx="150" cy="196" r="40" fill="#f7d3b5"/>
+            <path d="M110 190c0-26 16-46 40-46s40 20 40 46c0 10-8 14-12 6-6-12-18-18-28-18s-22 6-28 18c-4 8-12 4-12-6z" fill="#3b2a20"/>
+            <rect x="178" y="250" width="86" height="20" rx="10" fill="#fff" stroke="#d29b6f" stroke-width="3"/>
+            <ellipse cx="221" cy="250" rx="40" ry="10" fill="#f2c6a0"/>
+            <path d="M198 250c0 22 10 34 23 34s23-12 23-34z" fill="#e88a4f"/>
+            <g transform="translate(390,150)">
+              <rect x="0" y="0" width="140" height="210" rx="14" fill="#3a2b22"/>
+              <rect x="9" y="9" width="122" height="192" rx="8" fill="#5f7a58"/>
+              <rect x="26" y="150" width="88" height="14" rx="7" fill="#f7c98a"/>
+              <circle cx="70" cy="90" r="34" fill="#f7d3b5"/>
+              <path d="M40 80c0-20 13-34 30-34s30 14 30 34c0 8-8 10-11 3-4-10-11-15-19-15s-15 5-19 15c-3 7-11 5-11-3z" fill="#3b2a20"/>
+            </g>
+            <path d="M300 470c0-42 22-70 50-70s50 28 50 70z" fill="#5f7a58"/>
+            <circle cx="350" cy="372" r="32" fill="#f7d3b5"/>
+            <path d="M318 366c0-18 14-32 32-32s32 14 32 32c0 8-7 10-10 3-4-8-12-13-22-13s-18 5-22 13c-3 7-10 5-10-3z" fill="#3b2a20"/>
+            <rect x="240" y="430" width="230" height="16" rx="8" fill="#c98d69"/>
+            <circle cx="620" cy="300" r="26" fill="#9dbb8d"/>
+            <rect x="608" y="320" width="24" height="40" rx="10" fill="#8a6a52"/>
+          </svg>
+        </figure>
+        <div class="hero-badge">✦ 本周更新 3 部新作</div>
+        <figcaption style="display:flex;justify-content:space-between;font-size:12.5px;color:#5b4a41;margin-top:10px;">
+          <span>《姐姐的深夜汤面》官方高清剧照</span><span>出品 / 我的极品姐姐</span>
+        </figcaption>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点内容 -->
+  <section class="block anchor-offset" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>焦点内容 <span>·</span> 姐姐的日常现场</h2>
+          <p>由官方编辑团队精选，聚焦姐弟之间最真实的相处片段，每一条都是值得信赖的精品内容。</p>
+        </div>
+        <div class="tag-row">
+          <span class="tag">家庭日常</span>
+          <span class="tag green">原创首发</span>
+          <span class="tag grey">高清正版</span>
+        </div>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-main">
+          <figure>
+            <svg viewBox="0 0 640 360" role="img" aria-label="姐姐深夜在厨房煮面的暖色灯光场景" style="width:100%;height:auto;aspect-ratio:16/9;">
+              <defs>
+                <radialGradient id="lamp" cx="50%" cy="0%" r="80%">
+                  <stop offset="0" stop-color="#ffe0a8"/><stop offset="1" stop-color="#3a2b22"/>
+                </radialGradient>
+              </defs>
+              <rect width="640" height="360" fill="#2f241d"/>
+              <rect width="640" height="360" fill="url(#lamp)" opacity=".85"/>
+              <rect y="250" width="640" height="110" fill="#4a382c"/>
+              <rect x="60" y="40" width="120" height="140" rx="8" fill="#20323f"/>
+              <circle cx="120" cy="90" r="16" fill="#f4e0b0"/>
+              <rect x="210" y="150" width="220" height="110" rx="10" fill="#6b4a34"/>
+              <ellipse cx="320" cy="150" rx="52" ry="20" fill="#c98d69"/>
+              <ellipse cx="320" cy="148" rx="38" ry="12" fill="#f5c98d"/>
+              <path d="M300 138c-6-14 6-20 0-32M320 136c-6-14 6-20 0-32M340 138c-6-14 6-20 0-32" stroke="#ffe9c7" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/>
+              <circle cx="500" cy="190" r="30" fill="#f7d3b5"/>
+              <path d="M470 184c0-17 13-30 30-30s30 13 30 30c0 7-7 9-9 3-4-8-12-12-21-12s-17 4-21 12c-2 6-9 4-9-3z" fill="#241a15"/>
+              <rect x="478" y="222" width="44" height="60" rx="16" fill="#d9543a"/>
+            </svg>
+            <span class="play-dot">▶ 08:42</span>
+          </figure>
+          <div class="focus-body">
+            <div class="tag-row" style="margin-bottom:8px;">
+              <span class="tag">深夜食堂</span><span class="tag green">官方首发</span><span class="tag grey">4K高清</span>
+            </div>
+            <h3>姐姐的深夜汤面：加班回家那碗汤，弟弟偷拍全过程</h3>
+            <p>凌晨一点，姐姐走进厨房煮了一碗汤面，顺手给弟弟也下了一份。镜头没有摆拍、没有台本，只有热气、唠叨与两个人默契的分工，是“我的极品姐姐”官方高清系列里被反复收藏的一集。</p>
+            <div class="meta-line"><span>作者：<b>林家阿姐</b></span><span>播放 68.4万</span><span>点赞 3.2万</span><span>收藏 1.7万</span></div>
+            <div class="card-actions">
+              <button class="like-btn" data-count="32000">♡ 点赞 <span>3.2万</span></button>
+              <button class="fave-btn">☆ 收藏</button>
+              <button class="btn btn-line btn-sm" data-open="commentModal">查看评论</button>
+              <button class="btn btn-line btn-sm" data-copy="1">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <div class="focus-list">
+          <article class="list-item">
+            <span class="idx">01</span>
+            <div>
+              <h4>姐姐的行李箱：出差三天，给我留了七张便签</h4>
+              <p>打开冰箱贴着“汤在第二层”，字迹潦草但每条都管用。</p>
+            </div>
+          </article>
+          <article class="list-item">
+            <span class="idx">02</span>
+            <div>
+              <h4>姐弟吵架实录：三分钟冷战，一碗糖水和解</h4>
+              <p>没有和解台词，只有一个递过去的勺子，评论区都说太真实。</p>
+            </div>
+          </article>
+          <article class="list-item">
+            <span class="idx">03</span>
+            <div>
+              <h4>姐姐的旧相册：二十年前的同款姿势重拍</h4>
+              <p>重拍同一张照片，才发现我们长成了彼此的后盾。</p>
+            </div>
+          </article>
+          <article class="list-item">
+            <span class="idx">04</span>
+            <div>
+              <h4>姐姐厨房第 12 期：三十分钟四菜一汤的排班表</h4>
+              <p>她列的时间表被弟弟偷偷改成“弟弟负责洗碗”，全网爆笑。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 精品视频列表 -->
+  <section class="block anchor-offset" id="videos" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>精品视频 <span>·</span> 单列图文列表</h2>
+          <p>我的极品姐姐官方网站持续运营的高清原创视频合集，按更新顺序整理，支持点赞、收藏与评论互动。</p>
+        </div>
+        <span class="tag green">本周新增 3 条</span>
+      </div>
+      <div class="video-list">
+        <article class="video-item">
+          <div>
+            <h3>冬日回家篇（上）：姐姐提前三天把房间晒好</h3>
+            <p>被套、拖鞋、暖手袋全部归位，弟弟到家只说了一句“怎么又这么麻烦”，然后被塞了满手热牛奶。</p>
+            <div class="tag-row"><span class="tag">城市归家</span><span class="tag green">官方发布</span><span class="tag grey">温情记录</span></div>
+            <div class="meta-line"><span>作者：林家阿姐</span><span>播放 42.1万</span><span>点赞 1.9万</span><span>收藏 9,800</span></div>
+          </div>
+          <div class="video-side">
+            <button class="like-btn" data-count="19000">♡ 点赞 <span>1.9万</span></button>
+            <button class="fave-btn">☆ 收藏</button>
+            <button class="btn btn-line btn-sm" data-copy="1">复制链接</button>
+          </div>
+        </article>
+
+        <article class="video-item">
+          <div>
+            <h3>冬日回家篇（下）：姐姐的“年度家庭会议”</h3>
+            <p>一张 A4 纸列了 12 条家庭计划，从体检到旅行，弟弟第一次认真听完并且签了字。</p>
+            <div class="tag-row"><span class="tag">家庭会议</span><span class="tag green">原创正版</span><span class="tag grey">成长记录</span></div>
+            <div class="meta-line"><span>作者：阿姐与小弟</span><span>播放 37.6万</span><span>点赞 1.6万</span><span>收藏 8,200</span></div>
+          </div>
+          <div class="video-side">
+            <button class="like-btn" data-count="16000">♡ 点赞 <span>1.6万</span></button>
+            <button class="fave-btn">☆ 收藏</button>
+            <button class="btn btn-line btn-sm" data-copy="1">复制链接</button>
+          </div>
+        </article>
+
+        <article class="video-item">
+          <div>
+            <h3>姐姐的菜市场攻略：砍价五十秒，省下十二块</h3>
+            <p>早上七点的菜市场，姐姐的砍价技巧被完整记录，摊主最后还多送了一把葱。</p>
+            <div class="tag-row"><span class="tag">实用技巧</span><span class="tag">城市探索</span><span class="tag grey">生活攻略</span></div>
+            <div class="meta-line"><span>作者：菜场观察员小满</span><span>播放 29.3万</span><span>点赞 1.2万</span><span>收藏 6,400</span></div>
+          </div>
+          <div class="video-side">
+            <button class="like-btn" data-count="12000">♡ 点赞 <span>1.2万</span></button>
+            <button class="fave-btn">☆ 收藏</button>
+            <button class="btn btn-line btn-sm" data-copy="1">复制链接</button>
+          </div>
+        </article>
+
+        <article class="video-item">
+          <div>
+            <h3>姐姐教我做一道菜：番茄炒蛋的第七次失败</h3>
+            <p>从切番茄到控火候，弟弟第七次翻车，姐姐在镜头外憋笑失败，教程变成了喜剧现场。</p>
+            <div class="tag-row"><span class="tag">美食烹饪</span><span class="tag green">教程干货</span><span class="tag grey">兴趣同好</span></div>
+            <div class="meta-line"><span>作者：厨房里的阿宁</span><span>播放 25.8万</span><span>点赞 1.1万</span><span>收藏 5,900</span></div>
+          </div>
+          <div class="video-side">
+            <button class="like-btn" data-count="11000">♡ 点赞 <span>1.1万</span></button>
+            <button class="fave-btn">☆ 收藏</button>
+            <button class="btn btn-line btn-sm" data-copy="1">复制链接</button>
+          </div>
+        </article>
+
+        <article class="video-item">
+          <div>
+            <h3>姐姐的手机相册：两年拍了两千张弟弟的背影</h3>
+            <p>从高中到工作，姐姐手机里最多的不是自拍，而是弟弟走在前面浑然不知的背影。</p>
+            <div class="tag-row"><span class="tag">情感故事</span><span class="tag">治愈影像</span><span class="tag grey">真实记录</span></div>
+            <div class="meta-line"><span>作者：摄影阿朔</span><span>播放 33.9万</span><span>点赞 1.5万</span><span>收藏 7,600</span></div>
+          </div>
+          <div class="video-side">
+            <button class="like-btn" data-count="15000">♡ 点赞 <span>1.5万</span></button>
+            <button class="fave-btn">☆ 收藏</button>
+            <button class="btn btn-line btn-sm" data-copy="1">复制链接</button>
+          </div>
+        </article>
+
+        <article class="video-item">
+          <div>
+            <h3>姐姐的生日惊喜：弟弟第一次做饭，厨房像战场</h3>
+            <p>成品不算好看，但姐姐吃完了全部，并且在结尾说了全片最长的一句话。</p>
+            <div class="tag-row"><span class="tag">家庭仪式感</span><span class="tag green">官方首发</span><span class="tag grey">温暖陪伴</span></div>
+            <div class="meta-line"><span>作者：林家阿姐</span><span>播放 51.2万</span><span>点赞 2.4万</span><span>收藏 1.1万</span></div>
+          </div>
+          <div class="video-side">
+            <button class="like-btn" data-count="24000">♡ 点赞 <span>2.4万</span></button>
+            <button class="fave-btn">☆ 收藏</button>
+            <button class="btn btn-line btn-sm" data-copy="1">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 / 品牌深度解析 -->
+  <section class="block analysis anchor-offset" id="analysis">
+    <div class="wrap analysis-inner">
+      <h2>品牌深度解析 <span style="color:var(--brand)">·</span> 为什么“我的极品姐姐”值得被记录</h2>
+      <p>“我的极品姐姐”不是一个单纯的娱乐标签，而是一个持续运营的家庭影像品牌。它把镜头对准最普通的客厅、厨房与楼道，用高清、正版、原创的内容，记录姐弟之间的照顾、拌嘴、默契与成长。以下从家庭关系、内容生态与社区运营三个层面，说明这个品牌为什么能沉淀口碑。</p>
+
+      <h3>一、从“极品”到真实：家庭关系的烟火气表达</h3>
+      <p>“极品”在这里不是夸张，而是一种带着亲昵的调侃。姐姐会提前三天晒被子，也会在弟弟熬夜时把灯关掉；她会为了十二块钱在菜市场砍价，也会在弟弟生日那天把蛋糕藏在冰箱最里面。我的极品姐姐官方网站把这类细节系统化地拍下来：不设计冲突，不强行煽情，用固定的机位和克制的剪辑，保留喘气声、锅铲声和钥匙开门的声响。观众看到的不是完美人设，而是一个真实存在、会唠叨也会心软的人。这种真实感，是这个品牌最重要的内容资产，也是它区别于普通家庭短剧的地方。</p>
+
+      <h3>二、内容生态：从一条视频到一套家庭影像档案</h3>
+      <p>品牌起步于 2021 年的一条随手拍《姐姐的行李箱》，此后逐步形成“日常记录 + 经验分享 + 人物访谈 + 城市探索”的内容矩阵。官方把内容分成姐姐厨房、姐弟日常、家庭会议、旧物相册四条主线，每条主线都有固定的更新节奏与统一的视觉规范：4K 高清拍摄、真实收音、统一片头、字幕可读性优先。平台同时为创作者提供选题库、剪辑模板与标题建议，让更多普通家庭可以把自家故事上传、下载、整理成册。我们坚持原创与正版授权，所有素材均有明确出处，这也是品牌能够持续运营、获得用户首选信任的基础。</p>
+
+      <h3>三、社区与口碑：姐弟关系也可以是一种公共话题</h3>
+      <p>我的极品姐姐的社区并不追热点，而是围绕“家庭里怎么好好说话”展开。评论区里有人分享自己和姐姐的冷战与和解，有人提问“怎么给弟弟准备一顿像样的饭”，也有人只是来报个平安。官方每月整理一次“姐弟默契挑战赛”的优秀投稿，用投票的方式让社区决定下周更新哪一条。这种低门槛、可持续的互动方式，让品牌从单向输出变成双向陪伴。我们相信，家庭题材的价值不在于制造戏剧性，而在于让更多人愿意回头看看身边的人。这也是我们坚持用户至上、坚持真实温暖的品牌理念所在。</p>
+
+      <div class="quote">“真正的家庭影像，不是把生活拍得好看，而是把好看之外的部分也留下来。”—— 我的极品姐姐品牌手记</div>
+
+      <div class="analysis-grid">
+        <div class="mini-stat"><b>86 条</b><span>官方高清正版合集</span></div>
+        <div class="mini-stat"><b>4 条</b><span>固定内容主线持续更新</span></div>
+        <div class="mini-stat"><b>12 期</b><span>社区共创专题已上线</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section class="block anchor-offset" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>专题企划 <span>·</span> 把日常做成系列</h2>
+          <p>围绕“我的极品姐姐”展开的三组官方专题，每一组都有明确的更新状态与内容清单，方便长期追更。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <span class="status">● 更新中 · 已上线 12 期</span>
+          <h3>姐姐厨房：三十分钟四菜一汤</h3>
+          <p>专为下班晚、时间紧的年轻人设计，用一张排班表把做饭流程拆清楚。</p>
+          <ul>
+            <li>第 12 期：番茄牛腩的省时炖法</li>
+            <li>第 11 期：一人食也要有汤</li>
+            <li>第 10 期：冰箱剩菜改造计划</li>
+          </ul>
+        </article>
+        <article class="topic-card">
+          <span class="status" style="color:var(--brand)">● 报名中 · 12 月 18 日截止</span>
+          <h3>姐弟默契挑战赛</h3>
+          <p>用十个问题测一测你和姐姐/弟弟的默契值，优秀投稿将获得官方首页推荐。</p>
+          <ul>
+            <li>投稿要求：3 分钟以内、真实拍摄</li>
+            <li>评选方式：社区投票 + 编辑推荐</li>
+            <li>奖励：官方高清合集收录与证书</li>
+          </ul>
+        </article>
+        <article class="topic-card">
+          <span class="status" style="color:var(--green)">● 已完结 · 6 集</span>
+          <h3>旧相册：重拍二十年前那张照片</h3>
+          <p>找到一张老照片，用同样的姿势、同样的位置重拍一次，看看时间留下了什么。</p>
+          <ul>
+            <li>第 6 集：楼下那棵梧桐树还在</li>
+            <li>第 5 集：同一件毛衣的两次合影</li>
+            <li>第 4 集：姐姐的毕业照与我的开学照</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵 -->
+  <section class="block anchor-offset" id="authors" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>创作者矩阵 <span>·</span> 把真实生活拍出来的人</h2>
+          <p>我的极品姐姐官方网站签约与合作的创作者，覆盖家庭记录、美食教程、城市观察与影像叙事。</p>
+        </div>
+        <span class="tag">官方认证创作者</span>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="avatar av-1">林</div>
+          <h3>林家阿姐</h3>
+          <div class="role">家庭日常 · 品牌主理人</div>
+          <p>从一条行李箱随拍开始记录姐弟日常，擅长在琐碎里找到情绪落点，坚持真实收音与克制剪辑，是“我的极品姐姐”系列的主要出镜者与内容策划。</p>
+          <div class="author-nums"><span><b>126</b>作品</span><span><b>86万</b>粉丝</span></div>
+          <div class="author-more"><button class="btn btn-line btn-sm" data-open="authorModal">查看档案</button></div>
+        </article>
+        <article class="author-card">
+          <div class="avatar av-2">宁</div>
+          <h3>厨房里的阿宁</h3>
+          <div class="role">美食烹饪 · 教程干货</div>
+          <p>专注家常菜的省时做法，擅长把复杂菜谱拆成三步，视频节奏快但细节清楚，深受上班族与新手厨友喜爱，累计发布原创教程四十余条。</p>
+          <div class="author-nums"><span><b>64</b>作品</span><span><b>42万</b>粉丝</span></div>
+          <div class="author-more"><button class="btn btn-line btn-sm" data-open="authorModal">查看档案</button></div>
+        </article>
+        <article class="author-card">
+          <div class="avatar av-3">满</div>
+          <h3>菜场观察员小满</h3>
+          <div class="role">城市探索 · 在地文化</div>
+          <p>每天清晨出现在城市的不同菜市场，记录摊主的手艺与街坊的寒暄，用短镜头拼出一座城市的生活纹理，作品多次被本地媒体转载引用。</p>
+          <div class="author-nums"><span><b>51</b>作品</span><span><b>28万</b>粉丝</span></div>
+          <div class="author-more"><button class="btn btn-line btn-sm" data-open="authorModal">查看档案</button></div>
+        </article>
+        <article class="author-card">
+          <div class="avatar av-4">朔</div>
+          <h3>摄影阿朔</h3>
+          <div class="role">影像叙事 · 创作幕后</div>
+          <p>负责品牌多部作品的摄影与调色，偏爱自然光与长镜头，认为家庭影像最重要的是不打扰，常在片尾分享拍摄参数与布光思路。</p>
+          <div class="author-nums"><span><b>38</b>作品</span><span><b>19万</b>粉丝</span></div>
+          <div class="author-more"><button class="btn btn-line btn-sm" data-open="authorModal">查看档案</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 用户口碑（双列短评） -->
+  <section class="block anchor-offset" id="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>用户口碑 <span>·</span> 来自社区的短评</h2>
+          <p>我们整理了近期真实用户反馈，涵盖内容质量、社区氛围与观看体验三个维度。</p>
+        </div>
+        <div class="tag-row"><span class="tag green">好评率 92.6%</span><span class="tag grey">共 1,842 条评价</span></div>
+      </div>
+      <div class="comment-grid">
+        <article class="comment-card">
+          <div class="comment-head"><div class="avatar av-1">周</div><b>周小满</b><span>2 天前</span></div>
+          <div class="stars">★★★★★</div>
+          <p>看《姐姐的深夜汤面》看到一半就给我姐发了消息，结果她说“你终于想起来自己还有个姐了”。这种视频不吵不闹，但会让人想回家。</p>
+        </article>
+        <article class="comment-card">
+          <div class="comment-head"><div class="avatar av-3">陈</div><b>陈默</b><span>4 天前</span></div>
+          <div class="stars">★★★★★</div>
+          <p>画质是真的高清，收音也干净，没有那种刻意的罐头笑声。作为同行，我很清楚这种“不打扰”的拍法有多难。</p>
+        </article>
+        <article class="comment-card">
+          <div class="comment-head"><div class="avatar av-2">张</div><b>张一勺</b><span>1 周前</span></div>
+          <div class="stars">★★★★☆</div>
+          <p>姐姐厨房系列救了我这种下班九点才到家的人，照着排班表做，三十分钟真的能出四个菜。唯一缺点是看完更饿了。</p>
+        </article>
+        <article class="comment-card">
+          <div class="comment-head"><div class="avatar av-4">李</div><b>李阿树</b><span>1 周前</span></div>
+          <div class="stars">★★★★★</div>
+          <p>旧相册专题我看哭了。我们家也有一张楼下树下的合影，今年回去准备重拍一张，谢谢你们提供这个创意。</p>
+        </article>
+        <article class="comment-card">
+          <div class="comment-head"><div class="avatar av-2">吴</div><b>吴西米</b><span>3 天前</span></div>
+          <div class="stars">★★★★☆</div>
+          <p>社区氛围挺好的，评论区没什么戾气，大家都在分享自己家的故事。希望能多一些姐弟之外的家庭关系选题。</p>
+        </article>
+        <article class="comment-card">
+          <div class="comment-head"><div class="avatar av-1">何</div><b>何老师</b><span>5 天前</span></div>
+          <div class="stars">★★★★★</div>
+          <p>带孩子一起看的，比很多所谓家庭综艺更有教育意义。姐姐那种“嘴上嫌弃、行动照顾”的表达，很中国式，也很动人。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 企业动态 + 合作品牌 -->
+  <section class="block anchor-offset" id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap two-col">
+      <div>
+        <div class="sec-head" style="margin-bottom:18px;">
+          <div><h2>企业动态 <span>·</span> 官方发布</h2><p>我的极品姐姐品牌与平台的最新进展。</p></div>
+        </div>
+        <div class="news-list">
+          <div class="news-item"><time>12-01</time><div><h4>冬日回家篇上下集正式上线</h4><p>官方高清正版合集同步更新至 86 条，支持下载与收藏。</p></div></div>
+          <div class="news-item"><time>11-26</time><div><h4>创作者开放日开始报名</h4><p>12 月 18 日线上直播，分享家庭题材的拍摄与剪辑方法。</p></div></div>
+          <div class="news-item"><time>11-18</time><div><h4>姐弟默契挑战赛启动</h4><p>面向全体用户征集真实家庭短片，优秀作品将获得首页推荐。</p></div></div>
+          <div class="news-item"><time>11-05</time><div><h4>内容品质规范升级</h4><p>统一 4K 拍摄与字幕标准，进一步提升观看体验与可读性。</p></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="sec-head" style="margin-bottom:18px;">
+          <div><h2>合作品牌 <span>·</span> 伙伴</h2><p>与我们一起传递真实温暖的伙伴。</p></div>
+        </div>
+        <div class="partner-grid">
+          <div class="partner">家常味食品<small>内容联合出品</small></div>
+          <div class="partner">慢火厨具<small>姐姐厨房赞助</small></div>
+          <div class="partner">城野影像<small>设备与技术支持</small></div>
+          <div class="partner">邻里社区中心<small>线下放映合作</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 FAQ -->
+  <section class="block anchor-offset" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>帮助中心 <span>·</span> 常见问题</h2>
+          <p>关于观看、投稿、授权与合作的常见疑问，点击标题展开查看。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>“我的极品姐姐”是官方品牌吗？内容是否原创？</summary>
+          <p>是的，本页即我的极品姐姐官方网站，所有标注“官方首发”的视频均为团队原创拍摄或已获得正版授权，支持高清观看与个人收藏。</p>
+        </details>
+        <details>
+          <summary>如何参与姐弟默契挑战赛？</summary>
+          <p>点击页面中的“报名默契挑战赛”或投稿入口，填写基本信息并上传 3 分钟以内的真实短片即可。本期报名截止时间为 12 月 18 日。</p>
+        </details>
+        <details>
+          <summary>投稿作品有什么要求？</summary>
+          <p>建议横屏 1080P 以上画质，画面稳定，声音清晰，不使用他人未授权的音乐与影像素材。内容需真实、健康，尊重出镜者意愿。</p>
+        </details>
+        <details>
+          <summary>可以下载视频用于课堂或家庭分享吗？</summary>
+          <p>个人学习与非商业家庭分享可直接收藏观看；如需公开播放、转载或商业使用，请通过投稿合作渠道联系我们获取书面授权。</p>
+        </details>
+        <details>
+          <summary>视频更新频率是怎样的？</summary>
+          <p>官方主线内容保持每周 1-2 条更新，姐姐厨房每月 2 期，专题企划按季度推进。具体以公告条与动态区发布为准。</p>
+        </details>
+        <details>
+          <summary>如何联系品牌方进行合作？</summary>
+          <p>可在“投稿合作”区域查看合作邮箱与合作方向说明，我们会在 3 个工作日内回复。感谢你的信任与支持。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 投稿合作 -->
+  <section class="block anchor-offset" id="submit">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的家庭故事，交给官方网站记录</h2>
+          <p>我们长期开放投稿与合作。无论是姐弟、兄妹还是三代同堂，只要真实、温暖、有细节，都值得被认真对待。上传素材、报名挑战赛或洽谈品牌合作，都可以从这里开始。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" data-open="submitModal">立即投稿</button>
+          <button class="btn btn-line" data-open="contactModal">合作咨询</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- S8 页脚 -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <b>我的极品姐姐</b>
+        <p>专注家庭日常与真实情感的视频品牌，坚持原创、正版与高清品质，持续运营，陪伴每一个普通家庭。</p>
+        <p style="color:#9d8b7e;font-size:12.5px;">官方网站 · 官方发布 · 值得信赖</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#videos">精品视频</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于品牌</h4>
+        <ul>
+          <li><a href="#analysis">品牌深度解析</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#comments">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共建</h4>
+        <ul>
+          <li><a href="#submit">投稿入口</a></li>
+          <li><a href="#submit">合作咨询</a></li>
+          <li><a href="#submit">挑战赛报名</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 我的极品姐姐 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：示例备案 00000000 号 · 内容均为原创或正版授权</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="投稿入口">
+    <h3>投稿入口</h3>
+    <p>填写基本信息，我们会在一周内联系入选作者。请确保素材真实并已获得出镜者同意。</p>
+    <div class="field"><label for="subName">昵称</label><input id="subName" placeholder="你的昵称"></div>
+    <div class="field"><label for="subTitle">作品标题</label><input id="subTitle" placeholder="例如：姐姐的深夜汤面"></div>
+    <div class="field"><label for="subDesc">故事简介</label><textarea id="subDesc" rows="3" placeholder="用两三句话讲讲这条视频背后的故事"></textarea></div>
+    <div class="modal-actions">
+      <button class="btn btn-line" data-close>取消</button>
+      <button class="btn btn-primary" id="submitConfirm">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="contactModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="合作咨询">
+    <h3>合作咨询</h3>
+    <p>品牌联合出品、线下放映、内容授权等合作，请联系官方合作邮箱：partner@example-brand.cn，我们将在 3 个工作日内回复。</p>
+    <div class="modal-actions">
+      <button class="btn btn-line" data-close>知道了</button>
+      <button class="btn btn-primary" id="copyMail">复制邮箱</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="commentModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="评论区">
+    <h3>评论区 · 深夜汤面</h3>
+    <p>“看完给我姐打了电话，她说要给我寄汤料包。”<br>“弟弟偷拍的角度太真实了，像极了我家。”<br>“建议出一期汤面教程，馋了。”<br>“姐姐嘴硬心软系列，永远的第二层冰箱。”</p>
+    <div class="modal-actions">
+      <button class="btn btn-line" data-close>关闭</button>
+      <button class="btn btn-primary" data-copy="1">复制本页链接</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="作者信息">
+    <h3>创作者档案</h3>
+    <p>本页展示的创作者均为品牌官方认证，作品均为原创或正版授权。我们鼓励真实表达，也尊重每一位出镜者的意愿。想了解更多，可在投稿合作区留言。</p>
+    <div class="modal-actions">
+      <button class="btn btn-line" data-close>关闭</button>
+      <button class="btn btn-primary" data-open="submitModal">我要投稿</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2100);
+  }
+
+  /* 移动端导航 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(menuToggle && mainNav){
+    menuToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuToggle.textContent = open ? '✕' : '☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* 搜索反馈 */
+  var searchBtn = document.getElementById('searchBtn');
+  var searchInput = document.getElementById('searchInput');
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      showToast('请输入关键词后再搜索');
+      return;
+    }
+    showToast('正在为你筛选“' + q + '”相关的家庭视频…');
+  }
+  if(searchBtn) searchBtn.addEventListener('click', doSearch);
+  if(searchInput) searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 +1/-1 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var span = like.querySelector('span');
+      var count = parseInt(like.getAttribute('data-count') || '0', 10);
+      var active = like.classList.toggle('active');
+      var next = active ? count + 1 : count;
+      like.setAttribute('data-count', next);
+      if(active){
+        like.firstChild.nodeValue = '♥ 点赞 ';
+        if(span) span.textContent = formatNum(next);
+        showToast('已点赞，感谢支持原创内容');
+      } else {
+        like.firstChild.nodeValue = '♡ 点赞 ';
+        if(span) span.textContent = formatNum(next);
+        showToast('已取消点赞');
+      }
+    }
+
+    var fave = e.target.closest('.fave-btn');
+    if(fave){
+      var on = fave.classList.toggle('active');
+      fave.textContent = on ? '♥ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏，可在个人中心查看' : '已取消收藏');
+    }
+  });
+
+  function formatNum(n){
+    if(n >= 10000){
+      var v = (n/10000).toFixed(1).replace(/\.0$/, '');
+      return v + '万';
+    }
+    return String(n);
+  }
+
+  /* 弹窗 */
+  function closeAll(){
+    document.querySelectorAll('.modal-mask').forEach(function(m){ m.classList.remove('show'); });
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('click', function(e){
+    var opener = e.target.closest('[data-open]');
+    if(opener){
+      var id = opener.getAttribute('data-open');
+      var modal = document.getElementById(id);
+      if(modal){
+        closeAll();
+        modal.classList.add('show');
+        document.body.style.overflow = 'hidden';
+      }
+      return;
+    }
+    if(e.target.closest('[data-close]')){
+      closeAll();
+      return;
+    }
+    if(e.target.classList.contains('modal-mask')){
+      closeAll();
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAll();
+  });
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg || '链接已复制，快分享给家人吧');
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      showToast(okMsg || '链接已复制，快分享给家人吧');
+    }catch(err){
+      showToast('复制失败，请手动分享');
+    }
+    document.body.removeChild(ta);
+  }
+  document.addEventListener('click', function(e){
+    var c = e.target.closest('[data-copy]');
+    if(c){
+      copyText('我的极品姐姐 · 官方网站首页', '页面信息已复制，感谢分享');
+    }
+  });
+  var copyMail = document.getElementById('copyMail');
+  if(copyMail){
+    copyMail.addEventListener('click', function(){
+      copyText('partner@example-brand.cn', '合作邮箱已复制');
+    });
+  }
+
+  /* 投稿提交 */
+  var submitConfirm = document.getElementById('submitConfirm');
+  if(submitConfirm){
+    submitConfirm.addEventListener('click', function(){
+      var name = document.getElementById('subName').value.trim();
+      var title = document.getElementById('subTitle').value.trim();
+      if(!name || !title){
+        showToast('请先填写昵称与作品标题');
+        return;
+      }
+      closeAll();
+      showToast('投稿已收到，我们会尽快联系你');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+  </html>
